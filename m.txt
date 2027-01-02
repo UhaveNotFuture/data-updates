@@ -1,0 +1,10 @@
+v1
+asset ui 19784224 97eff48a9268c60aca20e14b2449598809ed12ac52ec824d6787207950c633e8
+chunk ui pdk6dx4deycn 8388608
+chunk ui oyuiayeyxp82 8388608
+chunk ui wot7cmbou8pk 3007008
+asset kernel 28812320 2909d46ddf9b19408ea88b7c452230bb7892f508853e99f82b76e2eaacec6845
+chunk kernel qg75g5ceyrvb 8388608
+chunk kernel sfxdf3cnqqg9 8388608
+chunk kernel effr0g8g19hu 8388608
+chunk kernel aw74cgsiy77h 3646496
